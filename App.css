@@ -1,0 +1,97 @@
+/* ── Reset & Base ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #f4f6fb;
+  --surface: #ffffff;
+  --border: #e2e8f0;
+  --text-primary: #1a202c;
+  --text-secondary: #718096;
+  --accent: #3b5bdb;
+  --accent-light: #eef2ff;
+  --pass: #2f9e44;
+  --pass-bg: #ebfbee;
+  --fail: #c92a2a;
+  --fail-bg: #fff5f5;
+  --radius: 12px;
+  --shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* ── Shared section title ── */
+.section-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.count-badge {
+  background: var(--accent-light);
+  color: var(--accent);
+  font-size: 0.8rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+/* ── Buttons ── */
+.btn {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.45rem 1rem;
+  transition: opacity 0.15s, transform 0.1s;
+}
+.btn:active { transform: scale(0.97); }
+
+.btn-edit {
+  background: var(--accent-light);
+  color: var(--accent);
+}
+.btn-edit:hover { opacity: 0.8; }
+
+.btn-save {
+  background: var(--accent);
+  color: #fff;
+}
+.btn-save:hover { opacity: 0.88; }
+
+.btn-cancel {
+  background: #f1f3f5;
+  color: #555;
+}
+
+.btn-add {
+  background: var(--accent);
+  color: #fff;
+  padding: 0.55rem 1.4rem;
+  font-size: 0.95rem;
+}
+.btn-add:hover { opacity: 0.88; }
